@@ -120,7 +120,7 @@ export default function App() {
       "Automatic refusal for unsupported answers"
     ],
     github: "https://github.com/kicha7887/VERITY",
-    demo: null,
+    demo: "https://verity-app.streamlit.app/",
   },
   /*
     {

@@ -28,21 +28,27 @@ export default function App() {
 
   const projects = [
     {
-      id: 1, icon: "🤖", title: "AI ATS Suite", category: "Resume Intelligence Platform",
+      id: 1, icon: "🤖",
+      title: "AI ATS Suite",
+      category: "Resume Intelligence Platform",
       desc: "AI-powered resume analyzer that optimizes resumes for ATS compatibility and job matching.",
       fullDesc: "The project improves employment opportunities by helping job seekers create ATS-compliant resumes and better align their skills with industry requirements, supporting career growth and decent work opportunities.",
       tech: ["Python", "NLTK", "Scikit-Learn", "Streamlit", "PyPDF2", "Plotly", "PDFMiner"],
       features: ["ATS compatibility score analysis", "AI-powered resume & JD matching", "Missing keyword detection", "Resume ranking and feedback system", "Professional resume builder"],
-      github: "https://github.com/kicha7887/AI-Based_ATS_Resume_Filter", demo: "https://ai-based-ats-resume-filter.onrender.com/",
+      github: "https://github.com/kicha7887/AI-Based_ATS_Resume_Filter",
+      demo: "https://ai-based-ats-resume-filter.onrender.com/",
     },
 
     {
-      id: 2, icon: "👁️", title: "AI-Based Phishing Website Detector", category: "Cybersecurity | Machine Learning",
+      id: 2, icon: "👁️",
+      title: "AI-Based Phishing Website Detector",
+      category: "Cybersecurity | Machine Learning",
       desc: "AI-powered phishing website detector using machine learning, WHOIS, and SSL threat analysis.",
       fullDesc: "AI-Based Phishing Website Detector is an intelligent cybersecurity platform that detects phishing websites using machine learning, URL intelligence, WHOIS analysis, and SSL verification in real time.",
       tech: ["Python", "Scikit-Learn", "XGBoost", "Random Forest", "Streamlit", "SQLite"],
       features: ["Real-time phishing URL detection", "WHOIS & SSL certificate analysis", "Random Forest & XGBoost models", "Explainable AI threat scoring", "Interactive Streamlit dashboard"],
-      github: "https://github.com/kicha7887/Phishing-URL-Detector", demo: "https://phishingwebsitechecker.streamlit.app/",
+      github: "https://github.com/kicha7887/Phishing-URL-Detector",
+      demo: "https://phishingwebsitechecker.streamlit.app/",
     },
 
     {
@@ -55,8 +61,9 @@ export default function App() {
       tech: ["Python", "FastAPI", "React.js", "Scikit-learn", "JWT", "Tailwind CSS"],
       features: ["Real-time malware detection", "95%+ detection accuracy", "Secure JWT authentication", "REST API integration", "Interactive analysis dashboard"],
       github: "https://github.com/kicha7887/malware-classifier",
-      demo: "https://malware-classifier-24jxf7ken-kishore-kumars-projects-b4e42267.vercel.app/",
+      demo: null,
     },
+
     {
       id: 4,
       icon: "⚡",
@@ -69,6 +76,7 @@ export default function App() {
       github: "https://github.com/kicha7887/GENai_prjt/tree/main",
       demo: null,
     },
+
     {
       id: 5,
       icon: "⏱️",
@@ -81,15 +89,40 @@ export default function App() {
       github: "https://github.com/kicha7887/focus-sense",
       demo: null,
     },
-    /*
-    {
-      id: 4, icon: "📈", title: "DataMind", category: "Business Intelligence",
-      desc: "Executive-grade Power BI dashboard suite for retail and e-commerce analytics.",
-      fullDesc: "DataMind is a collection of 5 interconnected Power BI dashboards for a retail chain covering sales analytics, inventory management, customer segmentation, and demand forecasting. Processes 2M+ records daily with sub-second query performance.",
-      tech: ["Power BI", "SQL", "Python", "DAX", "Azure Synapse", "Excel"],
-      features: ["5 interconnected dashboards", "2M+ daily record processing", "Customer segmentation (RFM)", "Demand forecasting (ARIMA)", "Executive summary reports"],
-      github: "https://github.com/kishorkumar/datamind", demo: null,
-    },
+      {
+    id: 4,
+    icon: "🔍",
+    title: "VERITY",
+    category: "AI / Multimodal RAG",
+    desc: "Evidence-first multimodal RAG platform with deterministic verification and explainable AI for complex government and technical reports.",
+    fullDesc: "VERITY (Every Answer Has Evidence) is an evidence-first multimodal Retrieval-Augmented Generation platform designed for government publications, policy briefs, and statistical reports. It processes PDFs containing text, tables, charts, and scanned pages using PyMuPDF, pdfplumber, and OCR. Powered by Gemini and FAISS, it retrieves relevant evidence and verifies every generated claim using numerical exactness, lexical overlap, and page-level citation validation. It prevents hallucinations by refusing to answer when sufficient evidence is unavailable.",
+    tech: [
+      "Python",
+      "Streamlit",
+      "Google Gemini",
+      "FAISS",
+      "PyMuPDF",
+      "pdfplumber",
+      "Sentence Transformers",
+      "Tesseract OCR",
+      "Scikit-learn",
+      "Plotly"
+    ],
+    features: [
+      "Evidence-first multimodal RAG pipeline",
+      "Deterministic hallucination verification",
+      "PDF text, table, chart and image extraction",
+      "Semantic search with FAISS vector indexing",
+      "OCR fallback for scanned documents",
+      "Page-level citations with visual evidence inspection",
+      "Multi-document comparative reasoning",
+      "Interactive analytics and evaluation dashboard",
+      "Automatic refusal for unsupported answers"
+    ],
+    github: "https://github.com/kicha7887/VERITY",
+    demo: null,
+  },
+  /*
     {
       id: 5, icon: "⚡", title: "AutoML Studio", category: "MLOps",
       desc: "End-to-end automated ML pipeline with CI/CD integration and model versioning.",
